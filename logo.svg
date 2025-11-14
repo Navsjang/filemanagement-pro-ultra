@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120">
+<style>
+@keyframes glow {0%{filter:drop-shadow(0 0 4px rgba(0,160,255,0.6))}50%{filter:drop-shadow(0 0 12px rgba(0,200,255,0.9))}100%{filter:drop-shadow(0 0 4px rgba(0,160,255,0.6))}}
+text{font-family:Segoe UI,Roboto,Arial;fill:white;font-weight:700;font-size:40px}
+rect{fill:#071021}
+</style>
+<rect width="100%" height="100%" rx="12" fill="#071021"/>
+<text x="30" y="72" style="animation:glow 3s infinite;">FileManagement Pro</text>
+</svg>

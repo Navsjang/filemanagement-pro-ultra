@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FileManagement Pro — Ultimate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="logo-wrap"><img src="logo.svg" alt="logo" class="logo-svg"/></div>
+  <h1>FileManagement Pro</h1>
+  <p class="subtitle">Learn file management creatively — interactive demos, quizzes, and tools.</p>
+</header>
+
+<nav class="main-nav">
+  <button onclick="nav('landing')">Home</button>
+  <button onclick="nav('topics')">Topics</button>
+  <button onclick="nav('tools')">Tools</button>
+  <button onclick="nav('quiz')">Quiz</button>
+  <button onclick="nav('download')">Download</button>
+</nav>
+
+<main>
+<section id="landing" class="page">
+  <h2>Welcome — Product Launch Style</h2>
+  <p>This interactive site demonstrates:</p>
+  <ul>
+    <li>Absolute vs Relative Paths</li>
+    <li>Search Operators & Saved Searches</li>
+    <li>Organizing with System Folders</li>
+  </ul>
+  <div class="cta-row">
+    <a class="btn" href="#" onclick="nav('topics')">Explore Topics</a>
+    <a class="btn" href="#" onclick="nav('tools')">Try Tools</a>
+  </div>
+</section>
+
+<section id="topics" class="page hidden">
+  <h2>Topics</h2>
+  <div class="cards">
+    <div class="card" onclick="openTopic('paths')">
+      <h3>Absolute vs Relative Paths</h3><p>Definition, examples, animated diagram.</p>
+    </div>
+    <div class="card" onclick="openTopic('search')">
+      <h3>Search Operators & Saved Searches</h3><p>Filter files fast. Save queries.</p>
+    </div>
+    <div class="card" onclick="openTopic('organize')">
+      <h3>Organize with System Folders</h3><p>Auto-organize and conventions.</p>
+    </div>
+  </div>
+
+  <div id="topic-area">
+    <!-- dynamic content -->
+  </div>
+</section>
+
+<section id="tools" class="page hidden">
+  <h2>Tools</h2>
+  <div class="tool-box">
+    <div class="tool">
+      <h4>Path Converter</h4>
+      <input id="pathInput" placeholder="Enter a path or relative path"/>
+      <button onclick="convertPath()">Convert</button>
+      <pre id="pathOutput"></pre>
+    </div>
+    <div class="tool">
+      <h4>Search Simulator</h4>
+      <input id="searchInput" placeholder="e.g. *.docx or report* or *summary*"/>
+      <button onclick="runSearch()">Run</button>
+      <pre id="searchOutput"></pre>
+    </div>
+    <div class="tool">
+      <h4>Drag & Drop Organizer</h4>
+      <div id="dropArea" class="drop-area">
+        <div class="file" draggable="true" ondragstart="drag(event)" id="f1">report.docx</div>
+        <div class="file" draggable="true" ondragstart="drag(event)" id="f2">photo.jpg</div>
+        <div class="file" draggable="true" ondragstart="drag(event)" id="f3">song.mp3</div>
+      </div>
+      <div class="folders">
+        <div class="folder" ondragover="allowDrop(event)" ondrop="dropTo(event,'Documents')">Documents</div>
+        <div class="folder" ondragover="allowDrop(event)" ondrop="dropTo(event,'Images')">Images</div>
+        <div class="folder" ondragover="allowDrop(event)" ondrop="dropTo(event,'Music')">Music</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="page hidden">
+  <h2>Mini-Quiz</h2>
+  <div id="quizArea"></div>
+</section>
+
+<section id="download" class="page hidden">
+  <h2>Download</h2>
+  <p>Download the C++ demo and Python examples to run locally.</p>
+  <ul>
+    <li><a href="filemanagement_pro_advanced.cpp" download>C++ Interactive Demo</a></li>
+    <li><a href="file_management_examples.py" download>Python examples</a></li>
+  </ul>
+  <p>QR to Pages (placeholder): <img src="qr.png" class="qr"/></p>
+</section>
+
+<footer>
+  <p>Prepared for classroom demo — FileManagement Pro • Navsjang</p>
+</footer>
+
+<script src="app.js"></script>
+</main>
+</body>
+</html>
